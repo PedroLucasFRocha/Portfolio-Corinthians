@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiel Portfólio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;800;900&display=swap');
+
+:root {
+  --preto: #000;
+  --branco: #fff;
+  --cinza: #999;
+  --grafite: #333;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Raleway', Arial, sans-serif;
+  font-variant-numeric: lining-nums;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--preto);
+  background: var(--branco);
+}
+
+h1, h2 { font-weight: 900; text-transform: uppercase; line-height: 1.2; }
+
+/* Topo preto e menu branco */
+header { text-align: center; background: var(--preto); }
+
+h1 {
+  padding: 28px 16px;
+  color: var(--branco);
+  font-size: clamp(1.3rem, 5vw, 2.4rem);
+  border-bottom: 4px solid var(--cinza);
+}
+
+nav { background: var(--branco); box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 28px;
+  padding: 14px 12px;
+  list-style: none;
+}
+
+nav a {
+  color: var(--preto);
+  font-weight: 800;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+nav a:hover, nav a:focus-visible { color: var(--cinza); }
+
+/* Seções */
+section { padding: 48px max(20px, calc((100% - 860px) / 2)); }
+h2 { margin-bottom: 20px; font-size: 2rem; }
+
+/* Títulos */
+#Títulos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  background: #f4f4f4;
+}
+
+#Títulos h2, #Títulos p:first-of-type { grid-column: 1 / -1; }
+
+#Títulos p:not(:first-of-type) {
+  padding: 20px 10px;
+  text-align: center;
+  font-weight: 800;
+  color: var(--branco);
+  background: var(--preto);
+}
+
+/* Elenco: fundo preto e cartões */
+#Elenco {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+  color: var(--branco);
+  background: var(--preto);
+}
+
+#Elenco h2, #Elenco h2 + p, #Elenco h3 {
+  grid-column: 1 / -1;
+}
+
+#Elenco h2, #Elenco h2 + p { text-align: center; }
+#Elenco h2 { margin-bottom: 0; }
+
+#Elenco h3 {
+  margin-top: 24px;
+  color: var(--cinza);
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--cinza);
+}
+
+#Elenco h3 ~ p {
+  min-height: 130px;
+  padding: 10px;
+  font-weight: 800;
+  line-height: 1.3;
+  background: linear-gradient(var(--grafite), #0d0d0d);
+  border-bottom: 4px solid transparent;
+  transition: transform .2s, border-color .2s;
+}
+
+#Elenco h3 ~ p:hover {
+  transform: translateY(-4px);
+  border-color: var(--cinza);
+}
+#Contatos { text-align: center; color: var(--branco); background: var(--grafite); }
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  color: var(--preto);
+  background: var(--branco);
+  border-radius: 30px;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.btn:hover, .btn:focus-visible { color: var(--branco); background: var(--cinza); }
+
+@media (max-width: 600px) {
+  #Elenco, #Títulos { grid-template-columns: 1fr 1fr; }
+}
+
+/* Imagens */
+.escudo {
+  display: block;
+  width: 90px;
+  margin: 0 auto;
+  padding-top: 16px;
+}
+
+.foto {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  margin-bottom: 24px;
+}
+
+#Títulos .foto { grid-column: 1 / -1; margin-bottom: 8px; }
+.redes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(16px, 5vw, 32px);
+  margin-top: 20px;
+}
+
+.redes img {
+  display: block;
+  width: clamp(32px, 9vw, 44px);
+  height: auto;
+}
+  h1 {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: clamp(10px, 3vw, 32px);
+  padding: 20px 10px;
+  font-size: clamp(0.85rem, 4.2vw, 2.4rem);
+  text-align: center;
+}
+h1 img {
+  width: clamp(56px, 18vw, 110px);
+  height: auto;
+}
+</style>
+<body>
+<header>
+  <h1>
+  <span>SPORT<br>CLUB</span>
+  <img src="https://upload.wikimedia.org/wikipedia/pt/b/b4/Corinthians_simbolo.png" alt="Escudo do Corinthians">
+  <span>CORINTHIANS<br>PAULISTA</span>
+  </h1>
+  <nav>
+    <ul>
+      <li><a href="#Sobre">Sobre</a></li>
+      <li><a href="#Títulos">Títulos</a></li>
+      <li><a href="#Elenco">Elenco</a></li>
+      <li><a href="#Neo Química Arena">Neo Química Arena</a></li>
+      <li><a href="#Contatos">Contatos</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<section id="Sobre">
+  <h2>Sobre</h2>
+    <p>Sport Club Corinthians Paulista é um time paulista de futebol que atualmente disputa campeonatos como Brasileirão Série A, Campeonato Paulista, Sulamericana e Copa do Brasil. 
+      <br> Fundado em 1 de Setembro de 1910, o time foi criado por 
+      5 operários, sendo eles: Anselmo Corrêa, Antônio Pereira, Carlos Silva, Joaquim Ambrósio e Raphael Perrone. <br>
+    O nome do time vem do time inglês "Corinthian Football Club", clube que fazia excursão pelo Brasil e chegou a vencer
+    o futuro maior rival do Corinthians: o Palmeiras. <br>
+   Além disso, Miguel Battaglia, o primeiro presidente do clube, fez uma afirmação que até hoje é lembrada pelos torcedores: "O Corinthians vai ser o time do povo e o povo é quem vai fazer o time!".
+    Surgindo assim, o Sport Club Corinthians Paulista, o Campeão dos Campeões!</p>
+  </section>
+  <section id="Títulos">
+    <h2>Títulos</h2>
+    <p>O gigante paulista conta com uma vasta lista de títulos, sendo os principais:</p>
+    <p>2x Mundial de Clubes</p>
+    <p>1x Copa Libertadores</p>
+    <p>1x Recopa Sul-Americana</p>
+    <p>7x Brasileirão Série A</p>
+    <p>4x Copa do Brasil</p>
+    <p>2x Supercopa Rei</p>
+    <p>31x Campeonato Paulista</p>
+  </section>
+<section id="Elenco">
+  <h2>Elenco</h2>
+  <p>O Time do Povo contém atualmente 33 jogadores registrados no BID, a lista dos jogadores são:</p>
+  <h3>Goleiros</h3>
+  <p>01 - Hugo Souza</p>
+  <p>40 - Felipe Longo</p>
+  <p>51 - Kauê Camargo</p>
+  <h3>Zagueiros</h3>
+  <p>55 - Iago Machado</p>
+  <p>03 - Gabriel Paulista</p>
+  <p>04 - João Pedro Tchoca</p>
+  <p>05 - André Ramalho</p>
+  <p>13 - Gustavo Henrique</p>
+  <h3>Laterais</h3>
+  <p>02 - Matheuzinho</p>
+  <p>21 - Matheus Bidu</p>
+  <p>26 - Fabricio Angileri</p>
+  <p>46 - Hugo</p>
+  <p>20 - Pedro Milans</p>
+  <h3>Meio campistas</h3>
+  <p>08 - Rodrigo Garro</p>
+  <p>77 - Jesse Lingard</p>
+  <p>07 - Breno Bidon</p>
+  <p>19 - André Carrillo</p>
+  <p>14 - Raniele</p>
+  <p>49 - André Luiz</p>
+  <p>29 - Allan</p>
+  <p>52 - Zakaria Labyad</p>
+  <p>23 - Matheus Pereira</p>
+  <p>61 - Dieguinho</p>
+  <p>35 - Charles</p>
+  <p>80 - Alex Santana</p>
+  <p>54 - Luiz Gustavo Bahia</p>
+  <h3>Atacantes</h3>
+  <p>10 - Memphis Depay</p>
+  <p>09 - Yuri Alberto</p>
+  <p>37 - Kaio César</p>
+  <p>56 - Gui Negão</p>
+  <p>18 - Pedro Raul</p>
+  <p>11 - Vitinho</p>
+  <p>31 Kayke Ferrari</p>
+ </section>
+<section id="Neo Química Arena">
+  <h2>Neo Química Arena</h2>
+  <p>Além de sua história, títulos e elenco, o Corinthians possui um estádio próprio para chamar de casa: a Neo Química Arena, batizada como Arena Corinthians. 
+    <br>O estádio foi inaugurado em Maio de 2014, um pouco antes da Copa do Mundo FIFA. Possuindo atualmente uma capacidade de 48.905 torcedores. 
+    <br> A casa corinthiana já foi palco de eventos gigantes como: Copa do Mundo FIFA 2014, sendo o estádio da abertura da edição; Olimpiadas RIO 2016; Copa América CONMEBOL 2019; NFL no Brasil 2026 e também será o Palco da Copa do Mundo Feminina FIFA 2027. 
+    <br> Por último, o estadio possui espaços para atrações, shows musicais e tour, como o Tour Casa do Povo; Museu do Povo; Festival CENA2K e Submundo 808.</p>
+ </section>
+<section id="Contatos">
+  <h2>Redes Sociais e Contatos</h2>
+  <p>Acesse as Redes Sociais do Corinthians ou envie um e-mail para tirar dúvidas!</p>
+  <div} class="redes">
+  <a href="https://www.instagram.com/corinthians" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram">
+  </a>
+  <a href="https://x.com/Corinthians" target="_blank">
+    <img src="https://cdn.simpleicons.org/x/white" alt="X">
+  </a>
+  <a href="https://www.facebook.com/corinthians" target="_blank">
+    <img src="https://cdn.simpleicons.org/facebook/white" alt="Facebook">
+  </a>
+  <a href="https://www.youtube.com/@corinthians" target="_blank">
+    <img src="https://cdn.simpleicons.org/youtube/white" alt="YouTube">
+  </a>
+  <a href="https://www.tiktok.com/@corinthians" target="_blank">
+    <img src="https://cdn.simpleicons.org/tiktok/white" alt="TikTok">
+  </a>
+  </div> 
+    <a class="btn" href="mailto:ouvidora@sccorinthians.com.br">Enviar e-mail</a>
+</section>
+</main>
+<script>
+  const semAnimacao = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Executa a função uma vez, quando o elemento aparece na tela
+function aoAparecer(elementos, funcao) {
+  const observador = new IntersectionObserver((entradas) => {
+    let ordem = 0;
+    entradas.forEach((entrada) => {
+      if (!entrada.isIntersecting) return;
+      funcao(entrada.target, ordem++);
+      observador.unobserve(entrada.target);
+    });
+  }, { threshold: 0.15 });
+
+  elementos.forEach((el) => observador.observe(el));
+}
+
+// Surge de baixo para cima, um depois do outro
+function surgir(el, ordem) {
+  el.animate(
+    [
+      { opacity: 0, transform: 'translateY(30px)' },
+      { opacity: 1, transform: 'translateY(0)' }
+    ],
+    { duration: 500, delay: ordem * 70, easing: 'ease-out', fill: 'backwards' }
+  );
+}
+
+//   
+function contar(el) {
+  const partes = el.textContent.trim().match(/^(\d+)x\s+(.*)$/);
+  if (!partes) return;
+
+  const total = Number(partes[1]);
+  const nome = partes[2];
+  const inicio = performance.now();
+
+  function passo(agora) {
+    const progresso = Math.min((agora - inicio) / 1200, 1);
+    el.textContent = `${Math.round(total * progresso)}x ${nome}`;
+    if (progresso < 1) requestAnimationFrame(passo);
+  }
+
+  requestAnimationFrame(passo);
+}
+
+if (!semAnimacao) {
+  aoAparecer(document.querySelectorAll('h2, .foto, #Elenco h3 ~ p'), surgir);
+  aoAparecer(document.querySelectorAll('#Títulos p'), contar);
+}
+
+// Destaca no menu a seção que está sendo vista
+const links = document.querySelectorAll('nav a');
+
+function marcarMenu() {
+  let atual = '';
+  document.querySelectorAll('main section').forEach((secao) => {
+    if (secao.getBoundingClientRect().top <= window.innerHeight / 3) {
+      atual = secao.id;
+    }
+  });
+
+  links.forEach((link) => {
+    const ativo = link.getAttribute('href') === `#${atual}`;
+    link.style.color = ativo ? '#000000' : '';
+  });
+}
+
+window.addEventListener('scroll', marcarMenu, { passive: true });
+marcarMenu();
+</script>
+</body>
+</html>
